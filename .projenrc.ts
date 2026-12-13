@@ -1,12 +1,17 @@
-import { awscdk } from 'projen';
+import { awscdk, github } from 'projen';
 import { NodePackageManager } from 'projen/lib/javascript';
 const project = new awscdk.AwsCdkConstructLibrary({
   author: 'Kazuho CryerShinozuka',
   authorAddress: 'malaysia.cryer@gmail.com',
   cdkVersion: '2.143.0',
   defaultReleaseBranch: 'main',
+  githubOptions: {
+    pullRequestLintOptions: {
+      trigger: github.PullRequestLintTrigger.PULL_REQUEST,
+    },
+  },
   packageManager: NodePackageManager.YARN_CLASSIC,
-  jsiiVersion: '~5.8.0',
+  jsiiVersion: '~6.0.0',
   name: 'cdk-preinstalled-amazon-linux-ec2',
   projenrcTs: true,
   repositoryUrl: 'https://github.com/badmintoncryer/cdk-preinstalled-amazon-linux-ec2.git',
@@ -22,7 +27,7 @@ const project = new awscdk.AwsCdkConstructLibrary({
   releaseToNpm: true,
   packageName: 'cdk-preinstalled-amazon-linux-ec2',
   npmTrustedPublishing: true,
-  workflowNodeVersion: '24',
+  workflowNodeVersion: '26',
   publishToPypi: {
     distName: 'cdk-preinstalled-amazon-linux-ec2',
     module: 'cdk_preinstalled_amazon_linux_ec2',

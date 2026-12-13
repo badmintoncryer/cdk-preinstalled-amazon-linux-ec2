@@ -4,6 +4,8 @@
 
 ### PreinstalledAmazonLinuxInstance <a name="PreinstalledAmazonLinuxInstance" id="cdk-preinstalled-amazon-linux-ec2.PreinstalledAmazonLinuxInstance"></a>
 
+- *Implements:* constructs.IConstruct, constructs.IDependable, aws-cdk-lib.IResource, aws-cdk-lib.aws_ec2.IInstance, aws-cdk-lib.aws_ec2.IConnectable, aws-cdk-lib.aws_iam.IGrantable
+
 Create an EC2 instance with preinstalled software.
 
 #### Initializers <a name="Initializers" id="cdk-preinstalled-amazon-linux-ec2.PreinstalledAmazonLinuxInstance.Initializer"></a>
